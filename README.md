@@ -1,6 +1,6 @@
 <div align="center">
   <a href="#gh-dark-mode-only">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c24,50:3b0764,100:6d28d9&height=220&section=header&text=Bea%20Moreira&fontSize=50&fontColor=f5f3ff&fontAlignY=38&desc=Software%20Engineer%20%E2%9C%A7%20IoT%20Master's%20Student&descSize=18&descAlignY=58&descColor=ddd6fe&animation=fadeIn" width="100%" alt="Header" />
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c24,50:3b0764,100:6d28d9&height=220&section=header&text=Beatriz%20Moreira⚝&fontSize=50&fontColor=f5f3ff&fontAlignY=38&desc=Software%20Engineer%20%E2%9C%A7%20IoT%20Master's%20Student&descSize=18&descAlignY=58&descColor=ddd6fe&animation=fadeIn" width="100%" alt="Header" />
   </a>
 </div>
 
